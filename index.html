@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Koaba Formación — Terapia ABA Basada en Evidencia</title>
+  <meta name="description" content="Koaba Formación ofrece terapia ABA basada en evidencia para niños y adultos, junto con formación especializada para maestros y psicólogos.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Koaba Formación — Terapia ABA Basada en Evidencia">
+  <meta property="og:description" content="Terapia de Análisis Conductual Aplicado para niños y adultos. Formación para profesionales de la educación y la psicología.">
+  <meta property="og:type" content="website">
+
+  <!-- Fonts -->
+  <link href="https://api.fontshare.com/v2/css?f[]=general-sans@300,400,500,600,700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="./base.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <!-- Scroll Progress -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Particle Canvas -->
+  <canvas class="particle-canvas" id="particleCanvas" aria-hidden="true"></canvas>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="#inicio" class="header__logo" aria-label="Koaba Formación — Inicio">
+        <img src="./assets/logo.jpg" alt="Koaba Formación — Terapia y Capacitación" class="header__logo-img">
+      </a>
+
+      <nav class="header__nav" aria-label="Navegación principal">
+        <ul class="header__nav-links" role="list">
+          <li><a href="#inicio" class="active">Inicio</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#formacion">Formación</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+        <div class="header__controls">
+          <button class="theme-toggle" data-theme-toggle aria-label="Cambiar a modo oscuro">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+            </svg>
+          </button>
+          <button class="mobile-toggle" id="mobileToggle" aria-label="Abrir menú" aria-expanded="false">
+            <span></span>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Mobile Nav -->
+  <nav class="mobile-nav" id="mobileNav" aria-label="Menú móvil">
+    <a href="#inicio">Inicio</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#formacion">Formación</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <main>
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="inicio">
+      <div class="hero__bg">
+        <img src="./assets/hero-therapy.png" alt="" loading="eager" width="1792" height="1024">
+      </div>
+      <div class="hero__overlay"></div>
+      <div class="hero__content">
+        <div class="hero__text">
+          <div class="hero__badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4 12 14.01l-3-3"/></svg>
+            Terapia Basada en Evidencia
+          </div>
+          <h1 class="hero__title">
+            Transformamos vidas con <em>Análisis Conductual Aplicado</em>
+          </h1>
+          <p class="hero__subtitle">
+            En Koaba Formación ofrecemos terapia ABA individualizada para niños y adultos, 
+            así como programas de formación especializada para maestros y psicólogos. 
+            Cada intervención se basa en la ciencia del comportamiento para resultados medibles.
+          </p>
+          <div class="hero__actions">
+            <a href="#contacto" class="btn btn--primary magnetic-btn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              Agendar Consulta
+            </a>
+            <a href="#servicios" class="btn btn--secondary magnetic-btn">
+              Conocer Servicios
+            </a>
+          </div>
+          <div class="hero__stats">
+            <div class="hero__stat">
+              <div class="hero__stat-number count-up" data-count="500">0</div>
+              <div class="hero__stat-label">Pacientes atendidos</div>
+            </div>
+            <div class="hero__stat">
+              <div class="hero__stat-number count-up" data-count="98">0</div>
+              <div class="hero__stat-label">% Satisfacción</div>
+            </div>
+            <div class="hero__stat">
+              <div class="hero__stat-number count-up" data-count="200">0</div>
+              <div class="hero__stat-label">Profesionales formados</div>
+            </div>
+          </div>
+        </div>
+        <div class="hero__visual parallax-container">
+          <div class="hero__image-frame parallax-element">
+            <img src="./assets/hero-therapy.png" alt="Espacio de terapia ABA con materiales organizados y ambiente cálido" loading="eager" width="1792" height="1024">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SERVICES ===================== -->
+    <section class="section section--alt" id="servicios">
+      <div class="section__header fade-in">
+        <div class="section__eyebrow">Nuestros Servicios</div>
+        <h2 class="section__title">Intervención ABA personalizada para cada necesidad</h2>
+        <p class="section__desc">
+          Diseñamos programas individualizados basados en la ciencia del comportamiento, 
+          adaptados a las metas específicas de cada persona.
+        </p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card fade-in">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </div>
+          <h3 class="service-card__title">Terapia ABA Infantil</h3>
+          <p class="service-card__desc">
+            Programas de intervención temprana y desarrollo de habilidades para niños 
+            con autismo y trastornos del neurodesarrollo. Sesiones individualizadas 1:1 
+            con programas de intervención personalizados. Sesiones 2:1 (2 niños, un terapeuta) 
+            con programas de intervención para desarrollo de habilidades pre académicas.
+          </p>
+        </div>
+        <div class="service-card fade-in">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          </div>
+          <h3 class="service-card__title">Formación para Profesionales Educativos</h3>
+          <p class="service-card__desc">
+            Cursos y talleres especializados para profesores y maestras sombra/facilitadoras. 
+            Capacitación en ABA, abordaje de conductas desafiantes en el aula, estrategias 
+            de intervención basadas en evidencia para integración de grupo y aprendizaje de 
+            alumnos neurodivergentes (Autismo, Síndrome de Down, TDAH).
+          </p>
+        </div>
+        <div class="service-card fade-in">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><circle cx="12" cy="12" r="10"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          </div>
+          <h3 class="service-card__title">Formación Especializada para Psicólogos</h3>
+          <p class="service-card__desc">
+            Cursos y talleres para Terapeutas Ocupacionales, Terapeutas de Lenguaje, 
+            Terapeutas de Integración Sensorial y Terapeutas Infantiles. Aprende principios 
+            de Análisis de la Conducta y cómo puede mejorar tu práctica en atención a 
+            neurodivergencia.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT / THERAPIST ===================== -->
+    <section class="section" id="nosotros">
+      <div class="section__header fade-in">
+        <div class="section__eyebrow">Nuestra Terapeuta</div>
+        <h2 class="section__title">Conoce a la especialista detrás de Koaba</h2>
+      </div>
+      <div class="about-layout">
+        <div class="about__portrait fade-in">
+          <img class="about__portrait-img" src="./assets/belen-portrait.png" alt="Belén González Leaños — Terapeuta ABA" loading="lazy" width="768" height="1024">
+          <div class="about__portrait-accent" aria-hidden="true"></div>
+        </div>
+        <div class="about__content fade-in">
+          <h3 class="about__name">Belén González Leaños</h3>
+          <div class="about__role">Directora y Terapeuta ABA</div>
+          <div class="about__bio">
+            <p>
+              Belén es la fundadora y directora de Koaba Formación. Con una sólida formación en 
+              Análisis Conductual Aplicado, ha dedicado su carrera a transformar la vida de 
+              niños y adultos a través de intervenciones basadas en evidencia científica.
+            </p>
+            <p>
+              Su enfoque combina rigor científico con calidez humana, creando ambientes terapéuticos 
+              donde cada persona puede desarrollar su máximo potencial. Además de la práctica clínica, 
+              Belén se apasiona por la formación de nuevos profesionales, compartiendo su conocimiento 
+              con maestros y psicólogos para multiplicar el impacto de la terapia ABA.
+            </p>
+          </div>
+
+          <div class="cv-timeline">
+            <h4 class="cv-timeline__title">Trayectoria Profesional</h4>
+            <div class="cv-item fade-in">
+              <div class="cv-item__dot"></div>
+              <div class="cv-item__text">
+                <span class="cv-year">Presente</span>
+                <h4>Directora de Koaba Formación</h4>
+                <p>Dirección clínica y académica. Diseño de programas de intervención ABA y cursos de formación profesional.</p>
+              </div>
+            </div>
+            <div class="cv-item fade-in">
+              <div class="cv-item__dot"></div>
+              <div class="cv-item__text">
+                <span class="cv-year">Formación Continua</span>
+                <h4>Especialización en Análisis Conductual Aplicado</h4>
+                <p>Formación avanzada en técnicas ABA, evaluación funcional, y diseño de planes de intervención conductuales.</p>
+              </div>
+            </div>
+            <div class="cv-item fade-in">
+              <div class="cv-item__dot"></div>
+              <div class="cv-item__text">
+                <span class="cv-year">Experiencia Clínica</span>
+                <h4>Terapeuta ABA — Atención Individualizada</h4>
+                <p>Intervención directa con niños y adultos. Desarrollo de programas de contingencia, registro de datos y seguimiento de progreso.</p>
+              </div>
+            </div>
+            <div class="cv-item fade-in">
+              <div class="cv-item__dot"></div>
+              <div class="cv-item__text">
+                <span class="cv-year">Docencia</span>
+                <h4>Formadora de Profesionales</h4>
+                <p>Capacitación y mentoría a maestros, psicólogos y terapeutas en estrategias de intervención basadas en evidencia.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FORMACIÓN ===================== -->
+    <section class="section section--alt" id="formacion">
+      <div class="section__header fade-in">
+        <div class="section__eyebrow">Formación Profesional</div>
+        <h2 class="section__title">Capacitación para maestros y psicólogos</h2>
+        <p class="section__desc">
+          Formación mixta (online y presencial) diseñada para profesionales que buscan 
+          ampliar sus herramientas de intervención conductual.
+        </p>
+      </div>
+      <div class="formacion-layout">
+        <div class="formacion__image fade-in">
+          <img src="./assets/formacion-scene.png" alt="Sesión de formación con profesionales en un aula moderna" loading="lazy" width="1792" height="1024">
+        </div>
+        <div class="formacion__content fade-in">
+          <ul class="formacion__list" role="list">
+            <li class="formacion__item">
+              <div class="formacion__item-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4 12 14.01l-3-3"/></svg>
+              </div>
+              <div class="formacion__item-text">
+                <h4>Fundamentos de la Terapia ABA</h4>
+                <p>Principios del condicionamiento operante, reforzamiento, extinción y modelamiento aplicados a contextos educativos y clínicos.</p>
+              </div>
+            </li>
+            <li class="formacion__item">
+              <div class="formacion__item-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4 12 14.01l-3-3"/></svg>
+              </div>
+              <div class="formacion__item-text">
+                <h4>Evaluación Funcional del Comportamiento</h4>
+                <p>Metodología para identificar antecedentes, conductas y consecuencias. Diseño de análisis funcionales y evaluaciones descriptivas.</p>
+              </div>
+            </li>
+            <li class="formacion__item">
+              <div class="formacion__item-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4 12 14.01l-3-3"/></svg>
+              </div>
+              <div class="formacion__item-text">
+                <h4>Manejo Conductual en el Aula</h4>
+                <p>Estrategias prácticas para maestros: sistemas de economía de fichas, horarios visuales, y programas de reforzamiento grupal.</p>
+              </div>
+            </li>
+            <li class="formacion__item">
+              <div class="formacion__item-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4 12 14.01l-3-3"/></svg>
+              </div>
+              <div class="formacion__item-text">
+                <h4>Diseño de Planes de Intervención</h4>
+                <p>Desarrollo de BIP (Behavioral Intervention Plans), programas de contingencia y sistemas de registro de datos para seguimiento objetivo.</p>
+              </div>
+            </li>
+            <li class="formacion__item">
+              <div class="formacion__item-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4 12 14.01l-3-3"/></svg>
+              </div>
+              <div class="formacion__item-text">
+                <h4>Ética y Práctica Profesional</h4>
+                <p>Lineamientos éticos del BACB, supervisión clínica, y mejores prácticas para la implementación responsable de la terapia ABA.</p>
+              </div>
+            </li>
+          </ul>
+          <div style="margin-top: var(--space-8);">
+            <a href="#contacto" class="btn btn--primary magnetic-btn">Solicitar Información</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TESTIMONIALS ===================== -->
+    <section class="section">
+      <div class="section__header fade-in">
+        <div class="section__eyebrow">Testimonios</div>
+        <h2 class="section__title">Lo que dicen nuestras familias</h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card fade-in">
+          <div class="testimonial-card__quote">"</div>
+          <p class="testimonial-card__text">
+            Desde que empezamos la terapia con Belén, hemos visto cambios increíbles en nuestro hijo. 
+            Su paciencia y profesionalismo nos dan mucha confianza. Las estrategias que nos enseña 
+            realmente funcionan en casa.
+          </p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">MR</div>
+            <div>
+              <div class="testimonial-card__name">María R.</div>
+              <div class="testimonial-card__role">Madre de paciente</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card fade-in">
+          <div class="testimonial-card__quote">"</div>
+          <p class="testimonial-card__text">
+            El curso de formación transformó mi manera de manejar el aula. Ahora tengo herramientas 
+            concretas y basadas en evidencia para trabajar con mis alumnos. La metodología de 
+            Koaba es clara y aplicable.
+          </p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">CL</div>
+            <div>
+              <div class="testimonial-card__name">Carlos L.</div>
+              <div class="testimonial-card__role">Maestro de educación especial</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card fade-in">
+          <div class="testimonial-card__quote">"</div>
+          <p class="testimonial-card__text">
+            Como psicóloga, la formación en ABA de Koaba me dio las bases que necesitaba para 
+            implementar intervenciones conductuales de calidad. Belén es una excelente formadora, 
+            combina teoría con casos prácticos de manera magistral.
+          </p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">AP</div>
+            <div>
+              <div class="testimonial-card__name">Ana P.</div>
+              <div class="testimonial-card__role">Psicóloga clínica</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="section section--alt" id="contacto">
+      <div class="section__header fade-in">
+        <div class="section__eyebrow">Contacto</div>
+        <h2 class="section__title">Estamos aquí para ayudarte</h2>
+        <p class="section__desc">
+          Agenda una consulta gratuita o solicita información sobre nuestros servicios 
+          de terapia y formación profesional.
+        </p>
+      </div>
+      <div class="contact-layout">
+        <div class="contact__info fade-in">
+          <div class="contact__channels">
+            <div class="contact__channel">
+              <div class="contact__channel-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div class="contact__channel-text">
+                <h4>Teléfono</h4>
+                <a href="tel:+5200000000">+52 (000) 000-0000</a>
+              </div>
+            </div>
+            <div class="contact__channel">
+              <div class="contact__channel-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div class="contact__channel-text">
+                <h4>Correo Electrónico</h4>
+                <a href="mailto:contacto@koabaformacion.com">contacto@koabaformacion.com</a>
+              </div>
+            </div>
+            <div class="contact__channel">
+              <div class="contact__channel-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div class="contact__channel-text">
+                <h4>Ubicación</h4>
+                <p>Consulta disponible presencial y en línea</p>
+              </div>
+            </div>
+            <div class="contact__channel">
+              <div class="contact__channel-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <div class="contact__channel-text">
+                <h4>Horario de Atención</h4>
+                <p>Lunes a Viernes: 9:00 — 18:00</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact__form-wrapper fade-in">
+          <form class="contact__form" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Nombre</label>
+                <input type="text" id="name" name="name" placeholder="Tu nombre" required>
+              </div>
+              <div class="form-group">
+                <label for="email">Correo</label>
+                <input type="email" id="email" name="email" placeholder="tu@correo.com" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="service">Servicio de Interés</label>
+              <select id="service" name="service">
+                <option value="">Selecciona un servicio</option>
+                <option value="terapia-infantil">Terapia ABA Infantil</option>
+                <option value="terapia-adultos">Terapia ABA para Adultos</option>
+                <option value="evaluacion">Evaluación Funcional</option>
+                <option value="formacion">Formación Profesional</option>
+                <option value="orientacion">Orientación a Familias</option>
+                <option value="otro">Otro</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Mensaje</label>
+              <textarea id="message" name="message" placeholder="Cuéntanos en qué podemos ayudarte..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary magnetic-btn" style="align-self: flex-start;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              Enviar Mensaje
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== LOCATION / MAP ===================== -->
+    <section class="section" id="ubicacion">
+      <div class="section__header fade-in">
+        <div class="section__eyebrow">Ubicación</div>
+        <h2 class="section__title">Encuéntranos</h2>
+        <p class="section__desc">
+          Ofrecemos consulta presencial y servicios en línea para tu comodidad.
+        </p>
+      </div>
+      <div class="location-wrapper fade-in">
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3762.661!2d-99.169!3d19.4326!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTnCsDI1JzU3LjQiTiA5OcKwMTAnMDguNCJX!5e0!3m2!1ses!2smx!4v1"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Ubicación de Koaba Formación"
+          aria-label="Mapa de ubicación de Koaba Formación"
+        ></iframe>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <a href="#inicio" class="footer__brand-logo">
+          <img src="./assets/logo.jpg" alt="Koaba Formación — Terapia y Capacitación" class="footer__logo-img">
+        </a>
+        <p>
+          Terapia de Análisis Conductual Aplicado basada en evidencia para niños y adultos. 
+          Formación especializada para profesionales de la educación y la psicología.
+        </p>
+      </div>
+      <div class="footer__col">
+        <h4>Navegación</h4>
+        <ul role="list">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#formacion">Formación</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Servicios</h4>
+        <ul role="list">
+          <li><a href="#servicios">Terapia ABA Infantil</a></li>
+          <li><a href="#servicios">Formación para Profesionales Educativos</a></li>
+          <li><a href="#servicios">Formación para Psicólogos</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>&copy; 2026 Koaba Formación. Todos los derechos reservados.</p>
+      <div class="footer__social">
+        <a href="#" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        </a>
+        <a href="#" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+        </a>
+        <a href="#" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Volver arriba">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <script src="./app.js" defer></script>
+<script data-pplx-inline-edit>
+(function(){
+  if(window===window.top)return;
+  function inlineAll(orig,clone){
+    if(orig.nodeType!==1)return;
+    try{
+      var cs=getComputedStyle(orig);
+      var t='';
+      for(var i=0;i<cs.length;i++){t+=cs[i]+':'+cs.getPropertyValue(cs[i])+';';}
+      clone.style.cssText=t;
+    }catch(e){}
+    var oc=orig.children,cc=clone.children;
+    for(var j=0;j<oc.length&&j<cc.length;j++){inlineAll(oc[j],cc[j]);}
+  }
+  function stripExternal(clone){
+    var imgs=clone.querySelectorAll('img');
+    for(var i=0;i<imgs.length;i++){
+      var s=imgs[i].getAttribute('src');
+      if(s&&!s.startsWith('data:'))imgs[i].removeAttribute('src');
+    }
+    var all=clone.querySelectorAll('*');
+    for(var i=0;i<all.length;i++){
+      var st=all[i].style.cssText;
+      if(st&&st.indexOf('url(')>=0){
+        all[i].style.cssText=st.replace(/url\(["']?(?!data:)[^)"']*["']?\)/gi,'none');
+      }
+    }
+  }
+  window.addEventListener('message',function(e){
+    if(!e.data||e.data.type!=='INLINE_EDIT_CAPTURE_REQUEST')return;
+    var scrollX=window.scrollX||window.pageXOffset||0;
+    var scrollY=window.scrollY||window.pageYOffset||0;
+    var w=window.innerWidth,h=window.innerHeight;
+    try{
+      var clone=document.documentElement.cloneNode(true);
+      var rm=clone.querySelectorAll('script,link[rel="stylesheet"],style');
+      for(var i=0;i<rm.length;i++){rm[i].remove();}
+      inlineAll(document.documentElement,clone);
+      stripExternal(clone);
+      var html=new XMLSerializer().serializeToString(clone);
+      var svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+w+'" height="'+h+'">'
+        +'<foreignObject width="100%" height="100%">'
+        +'<div xmlns="http://www.w3.org/1999/xhtml" style="width:'+w+'px;height:'+h+'px;overflow:hidden">'
+        +'<div style="transform:translate(-'+scrollX+'px,-'+scrollY+'px);transform-origin:top left">'
+        +html+'</div></div></foreignObject></svg>';
+      var svgUrl='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);
+      var img=new Image();
+      img.onload=function(){
+        var c=document.createElement('canvas');c.width=w;c.height=h;
+        c.getContext('2d').drawImage(img,0,0);
+        window.parent.postMessage({type:'INLINE_EDIT_SCREENSHOT_RESULT',dataUrl:c.toDataURL('image/png'),scrollX:scrollX,scrollY:scrollY},'*');
+      };
+      img.onerror=function(){
+        window.parent.postMessage({type:'INLINE_EDIT_SCREENSHOT_RESULT',dataUrl:null,scrollX:scrollX,scrollY:scrollY},'*');
+      };
+      img.src=svgUrl;
+    }catch(err){
+      window.parent.postMessage({type:'INLINE_EDIT_SCREENSHOT_RESULT',dataUrl:null,scrollX:scrollX,scrollY:scrollY},'*');
+    }
+  });
+})();
+</script></body>
+</html>
